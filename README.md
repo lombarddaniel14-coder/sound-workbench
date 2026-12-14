@@ -18,9 +18,9 @@ Layer it, check it, hear it in your game's moments, export it. No AI inside: you
 
 </div>
 
-<!-- demo-video -->
+https://github.com/user-attachments/assets/277304c5-d44f-4b5e-8536-c322a731b967
 
-<div align="center"><img src="docs/media/demo.gif" width="800" alt="Picking a kind of sound in the generator and rolling new versions of it"></div>
+<div align="center"><sub>67 seconds, sound on. No player (in the GitHub app, say)? <a href="docs/media/demo.gif">Watch a clip as a GIF</a>.</sub></div>
 
 > [!NOTE]
 > Made for **Outposts**, a habit game in TestFlight, whose 23 game moments come built in as a sample project. It works for any game: start a project, name your moments, and make a sound for each one.
