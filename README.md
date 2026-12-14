@@ -94,7 +94,7 @@ A sound is a small JSON document: its layers (notes, audio or a generator), then
 ### Tests
 
 ```powershell
-node --test kit/test/                  # the engine (Node 18 or newer)
+node --test "kit/test/*.test.mjs"      # the engine (Node 22 or newer)
 python -m unittest tests.test_server   # the server, on a temporary copy
 ```
 

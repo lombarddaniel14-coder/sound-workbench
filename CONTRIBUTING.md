@@ -9,7 +9,7 @@ Follow [Getting started](README.md#-getting-started) in the README.
 ## Before you open a pull request
 
 ```powershell
-node --test kit/test/                  # the engine
+node --test "kit/test/*.test.mjs"      # the engine (Node 22 or newer)
 python -m unittest tests.test_server   # the server, on a temporary copy
 ```
 
