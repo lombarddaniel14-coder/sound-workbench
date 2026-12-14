@@ -1,0 +1,16 @@
+name: An idea
+description: A kind of sound, an effect, or a way of working you'd like.
+labels: [idea]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: The idea
+      description: What you'd like to make or do, and what you do today instead.
+    validations:
+      required: true
+  - type: textarea
+    id: game
+    attributes:
+      label: Your game
+      description: Optional. What kind of game it's for helps decide what matters.

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Sound Workbench</title>
+<link rel="icon" href="/web/icon.png">
+<link rel="stylesheet" href="/web/app.css">
+<link rel="stylesheet" href="/web/editor/panels.css">
+<link rel="stylesheet" href="/web/editor/wave.css">
+<link rel="stylesheet" href="/web/editor/tracks.css">
+<link rel="stylesheet" href="/web/editor/roll.css">
+<link rel="stylesheet" href="/web/library.css">
+<script type="module" src="/web/app.js"></script>
+</head>
+<body>
+<div class="app" id="app" aria-busy="true">
+
+ <header class="top">
+  <h1 class="brand"><span class="brand-mark" aria-hidden="true"></span><span class="brand-text">Sound Workbench</span></h1>
+  <div class="top-project" id="psw"></div>
+  <div class="top-new" id="topNew"></div>
+  <span class="top-grow"></span>
+  <div class="top-controls" id="topControls"></div>
+ </header>
+
+ <aside class="rail" id="rail" data-rail aria-label="Slots and library">
+  <div class="rail-tabs" id="railTabs"></div>
+  <div class="rail-body">
+   <div class="rail-panel" id="railSlots" role="tabpanel" aria-label="Slots"></div>
+   <div class="rail-panel" id="railLibrary" role="tabpanel" aria-label="Library" hidden></div>
+  </div>
+ </aside>
+
+ <main class="main" id="main">
+  <section class="slotview" id="slotView" aria-label="Slot" hidden></section>
+  <section class="editor" id="editor" aria-label="Editor">
+   <div class="sh" id="soundHead"></div>
+   <div class="ed-empty" id="edEmpty" hidden></div>
+   <div class="ed-work" id="edWork">
+    <div class="ed-tracks" id="tracks"></div>
+    <div class="ed-wave" id="wave"></div>
+    <section class="ed-detail" id="detail" aria-label="Detail">
+     <div class="dt-bar"><div class="dt-tabs" id="dtTabs"></div><p class="dt-hint" id="dtHint"></p></div>
+     <div class="dt-panels">
+      <div class="dt-panel" id="tabNotes" role="tabpanel" aria-label="Notes" hidden></div>
+      <div class="dt-panel" id="tabGenerate" role="tabpanel" aria-label="Generate" hidden></div>
+      <div class="dt-panel" id="tabEffects" role="tabpanel" aria-label="Effects"></div>
+     </div>
+    </section>
+   </div>
+  </section>
+ </main>
+
+ <footer class="transport" id="transport" aria-label="Transport"></footer>
+</div>
+
+<div class="boot" id="boot" aria-hidden="true"><span class="boot-mark"></span><span class="boot-bar"><i></i></span></div>
+<div class="fatal" id="fatal" hidden></div>
+</body>
+</html>

@@ -1,0 +1,19 @@
+# personal notes and build records (kept on the author's computer, not published)
+STATUS.md
+HANDOFF.md
+CONTRACT.md
+CONTRACT-2.md
+ACCEPTANCE.md
+# the first version's page, kept locally for reference
+web/legacy/
+# your projects, sounds, uploads and exports
+data/
+# the game's shipped sounds: not this repository's to publish (see sounds/today/README.md)
+sounds/today/*.mp3
+# Python and Node
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+*.log
