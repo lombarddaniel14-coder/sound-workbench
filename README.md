@@ -18,7 +18,7 @@ Layer it, check it, hear it in your game's moments, export it. No AI inside: you
 
 </div>
 
-https://github.com/user-attachments/assets/277304c5-d44f-4b5e-8536-c322a731b967
+https://github.com/user-attachments/assets/23b2f005-48cb-4641-b5cd-30d7b18d0cc3
 
 <div align="center"><sub>67 seconds, sound on. No player (in the GitHub app, say)? <a href="docs/media/demo.gif">Watch a clip as a GIF</a>.</sub></div>
 
@@ -29,13 +29,35 @@ https://github.com/user-attachments/assets/277304c5-d44f-4b5e-8536-c322a731b967
 
 ## ✨ What it does
 
-| | |
-|:--|:--|
-| 🎲 **Make a sound from nothing**<br><sub>12 kinds: Coin, Jump, Laser, Explosion, Power-up, Hit, Blip, Click, Whoosh, Magic, Alarm, Bubble. Roll a new one, vary the one you like, shape pitch, length and punch, or open every setting of the synth. It snaps to your game's key.</sub> | <img src="docs/media/generate.png" alt="The generator: twelve kinds of sound and the sliders that shape one"> |
-| ✂️ **Edit just one part**<br><sub>Drag across the waveform to pick a part, then Cut, Keep only, Mute, Fade in, Fade out, Reverse, Louder, Quieter, or put any effect on that part alone.</sub> | <img src="docs/media/edit-a-part.png" alt="A part of a door sound picked on the waveform, with an echo on only that part"> |
-| 🎹 **Compose on a note grid**<br><sub>Nine instruments: steel pan, bell, glint, coin, stamp thump, wood block, plucked string, plus paper and wave textures. Notes can climb with the player's streak.</sub> | <img src="docs/media/note-grid.png" alt="The note grid with steel pan notes and their levels"> |
-| 🧱 **Layer anything**<br><sub>One sound can hold notes, uploaded audio and generators together, each with its own level, mute and solo, mixed under shared effects.</sub> | <img src="docs/media/editor.png" alt="A coin sound made of three layers: a steel pan run, a coin sparkle and a low thud"> |
-| 🎮 **Pick a sound for every moment**<br><sub>Each moment of your game gets drafts, your own sounds and a pick. Play a whole sequence of moments in context to hear how they sit together.</sub> | <img src="docs/media/moments.png" alt="The Coins in moment: today's sound, three drafts and the player's own sound, each with its checks"> |
+### 🎲 Make a sound from nothing
+
+12 kinds: Coin, Jump, Laser, Explosion, Power-up, Hit, Blip, Click, Whoosh, Magic, Alarm, Bubble. Roll a new one, vary the one you like, shape its pitch, length and punch, or open every setting of the synth. It snaps to your game's key.
+
+<img src="docs/media/generate.png" alt="The generator: twelve kinds of sound, the sliders that shape one, and Vary it">
+
+### ✂️ Edit just one part
+
+Drop in your own file, drag across the waveform to pick a part, then Cut, Keep only, Mute, Fade in, Fade out, Reverse, Louder, Quieter, or put any effect on that part alone.
+
+<img src="docs/media/edit-a-part.png" alt="A part of a door sound picked on the waveform, with an echo on only that part">
+
+### 🎹 Compose on a note grid
+
+Nine instruments: steel pan, bell, glint, coin, stamp thump, wood block and plucked string, plus paper and wave textures. Notes can climb with the player's streak.
+
+<img src="docs/media/note-grid.png" alt="The note grid with steel pan notes and their levels">
+
+### 🧱 Layer anything
+
+One sound can hold notes, uploaded audio and generators together, each with its own level, mute and solo, mixed under shared effects.
+
+<img src="docs/media/editor.png" alt="A coin sound made of three layers, a steel pan run, a coin sparkle and a low thud, over the mixed waveform">
+
+### 🎮 Pick a sound for every moment
+
+Each moment of your game gets drafts, your own sounds and a pick, with the checks beside every one. Play a sequence of moments in context to hear how they sit together.
+
+<img src="docs/media/moments.png" alt="The Coins in moment: today's sound, three drafts and your own sound, each with its checks">
 
 **And:**
 
